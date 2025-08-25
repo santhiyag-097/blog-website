@@ -1,0 +1,68 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #0d1321;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: #1f2937;
+  padding: 30px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 0 20px rgba(0, 123, 255, 0.3);
+}
+
+h1 {
+  text-align: center;
+  color: #ffcc00;
+  margin-bottom: 20px;
+}
+
+.registration-form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.registration-form input,
+.registration-form select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: none;
+  border-radius: 5px;
+  background: #374151;
+  color: white;
+}
+
+.registration-form button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background: #ffcc00;
+  color: #0d1321;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.payment-options {
+  margin-top: 10px;
+  padding-left: 10px;
+}
+
+.payment-options label {
+  display: block;
+  margin-top: 5px;
+  font-weight: normal;
+}
+
+.registration-form button:hover {
+  background: #e6b800;
+}

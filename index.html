@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IPL Match Registration</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>IPL TICKET BOOKING</h1>
+    <form action="#" method="post" class="registration-form">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" required pattern="[0-9]{10}" />
+
+      <label for="team">Favorite Team</label>
+      <select id="team" name="team" required>
+        <option value="">-- Select a Team --</option>
+        <option>Chennai Super Kings</option>
+        <option>Mumbai Indians</option>
+        <option>Royal Challengers Bangalore</option>
+        <option>Kolkata Knight Riders</option>
+        <option>Rajasthan Royals</option>
+        <option>Delhi Capitals</option>
+        <option>Sunrisers Hyderabad</option>
+        <option>Lucknow Super Giants</option>
+        <option>Gujarat Titans</option>
+        <option>Punjab Kings</option>
+      </select>
+
+      <label for="tickets">Number of Tickets</label>
+      <input type="number" id="tickets" name="tickets" min="1" max="10" required />
+      <label>Mode of Payment</label>
+<div class="payment-options">
+  <label><input type="radio" name="payment" value="Debit Card" /> Debit Card</label><br />
+  <label><input type="radio" name="payment" value="Net Banking" /> Net Banking</label><br/>
+</div>
+
+
+      <button type="submit">Book Now</button>
+    </form>
+  </div>
+</body>
+</html>
